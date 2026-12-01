@@ -1,5 +1,5 @@
 {
- "post_count": 146,
+ "post_count": 147,
  "used_ids": [
   "m039",
   "s024",
@@ -82,15 +82,6 @@
  ],
  "mame_vol": 49,
  "last_posts": [
-  {
-   "tweet_id": "2105347374985970065",
-   "posted_at": "2026-10-01T02:21:45.477952+09:00",
-   "category": "season",
-   "topic_id": "cal-10-01",
-   "text_head": "10月は全国の神社では『神無月』。一方、出雲大社がある島根県では『神在月』と呼ぶ",
-   "self_replied": true,
-   "measured": true
-  },
   {
    "tweet_id": "2105716555589853464",
    "posted_at": "2026-10-02T02:48:47.712338+09:00",
@@ -621,6 +612,15 @@
    "text_head": "師走の参拝は、一年間の出会いや経験への感謝を伝える大切な時間だと感じます。静寂の",
    "self_replied": false,
    "measured": true
+  },
+  {
+   "tweet_id": "2127564797445115928",
+   "posted_at": "2026-12-01T09:45:52.190864+09:00",
+   "category": "season",
+   "topic_id": "cal-12-01",
+   "text_head": "師走の参拝。一年を通じて守ってくれたことへの感謝を伝える季節がきました。⛩\n\n新",
+   "self_replied": false,
+   "measured": false
   }
  ]
 }
