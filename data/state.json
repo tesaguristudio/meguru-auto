@@ -1,5 +1,5 @@
 {
- "post_count": 147,
+ "post_count": 148,
  "used_ids": [
   "m039",
   "s024",
@@ -78,19 +78,11 @@
   "m023",
   "s008",
   "m042",
-  "q002"
+  "q002",
+  "s009"
  ],
  "mame_vol": 49,
  "last_posts": [
-  {
-   "tweet_id": "2105716555589853464",
-   "posted_at": "2026-10-02T02:48:47.712338+09:00",
-   "category": "mame",
-   "topic_id": "m054",
-   "text_head": "夜間参拝で御朱印は頂ける?ってご存知ですか?⛩\n\n夜間参拝は可能ですが、御朱印受",
-   "self_replied": true,
-   "measured": true
-  },
   {
    "tweet_id": "2106069300603691036",
    "posted_at": "2026-10-03T02:10:27.415651+09:00",
@@ -619,6 +611,15 @@
    "category": "season",
    "topic_id": "cal-12-01",
    "text_head": "師走の参拝。一年を通じて守ってくれたことへの感謝を伝える季節がきました。⛩\n\n新",
+   "self_replied": false,
+   "measured": false
+  },
+  {
+   "tweet_id": "2128065012761510000",
+   "posted_at": "2026-12-02T18:53:32.779987+09:00",
+   "category": "spot",
+   "topic_id": "s009",
+   "text_head": "奈良の春日大社は鹿との出会いも魅力。朱塗りの回廊を歩んでいると、ふっと神聖さを感",
    "self_replied": false,
    "measured": false
   }
