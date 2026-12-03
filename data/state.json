@@ -1,5 +1,5 @@
 {
- "post_count": 148,
+ "post_count": 149,
  "used_ids": [
   "m039",
   "s024",
@@ -79,19 +79,11 @@
   "s008",
   "m042",
   "q002",
-  "s009"
+  "s009",
+  "m017"
  ],
- "mame_vol": 49,
+ "mame_vol": 50,
  "last_posts": [
-  {
-   "tweet_id": "2106069300603691036",
-   "posted_at": "2026-10-03T02:10:27.415651+09:00",
-   "category": "mame",
-   "topic_id": "m047",
-   "text_head": "御朱印帳のカバー、実はけっこう大事な存在ですよね。参拝を重ねると、鞄の中での擦れ",
-   "self_replied": false,
-   "measured": true
-  },
   {
    "tweet_id": "2106198203347402834",
    "posted_at": "2026-10-03T10:42:39.307316+09:00",
@@ -620,6 +612,15 @@
    "category": "spot",
    "topic_id": "s009",
    "text_head": "奈良の春日大社は鹿との出会いも魅力。朱塗りの回廊を歩んでいると、ふっと神聖さを感",
+   "self_replied": false,
+   "measured": false
+  },
+  {
+   "tweet_id": "2128493524962377739",
+   "posted_at": "2026-12-03T23:16:18.868508+09:00",
+   "category": "mame",
+   "topic_id": "m017",
+   "text_head": "おみくじ、どうしてますか？⛩\n\n持ち帰ってもいいし、結んでもいい。どちらが正解と",
    "self_replied": false,
    "measured": false
   }
