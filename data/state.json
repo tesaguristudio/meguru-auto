@@ -1,5 +1,5 @@
 {
- "post_count": 149,
+ "post_count": 150,
  "used_ids": [
   "m039",
   "s024",
@@ -84,15 +84,6 @@
  ],
  "mame_vol": 50,
  "last_posts": [
-  {
-   "tweet_id": "2106198203347402834",
-   "posted_at": "2026-10-03T10:42:39.307316+09:00",
-   "category": "promo",
-   "topic_id": "promo",
-   "text_head": "参拝の記録、どうしていますか？📱\n\n御朱印帳は素敵だけど、写真もスマホにバラバラ",
-   "self_replied": false,
-   "measured": true
-  },
   {
    "tweet_id": "2106570691113816134",
    "posted_at": "2026-10-04T11:22:47.796363+09:00",
@@ -621,6 +612,15 @@
    "category": "mame",
    "topic_id": "m017",
    "text_head": "おみくじ、どうしてますか？⛩\n\n持ち帰ってもいいし、結んでもいい。どちらが正解と",
+   "self_replied": false,
+   "measured": false
+  },
+  {
+   "tweet_id": "2128944950587064518",
+   "posted_at": "2026-12-05T05:10:06.125091+09:00",
+   "category": "promo",
+   "topic_id": "promo",
+   "text_head": "参拝記録、どうしてますか？スマホで御朱印の写真を撮ったはいいけど、あとで見返すと",
    "self_replied": false,
    "measured": false
   }
