@@ -1,5 +1,5 @@
 {
- "post_count": 150,
+ "post_count": 151,
  "used_ids": [
   "m039",
   "s024",
@@ -80,19 +80,11 @@
   "m042",
   "q002",
   "s009",
-  "m017"
+  "m017",
+  "m033"
  ],
- "mame_vol": 50,
+ "mame_vol": 51,
  "last_posts": [
-  {
-   "tweet_id": "2106570691113816134",
-   "posted_at": "2026-10-04T11:22:47.796363+09:00",
-   "category": "mame",
-   "topic_id": "m055",
-   "text_head": "団体で参拝するときの御朱印対応、神社仏閣によって異なるってご存知ですか？⛩\n\n大",
-   "self_replied": false,
-   "measured": true
-  },
   {
    "tweet_id": "2107526689097912731",
    "posted_at": "2026-10-07T02:41:35.791124+09:00",
@@ -621,6 +613,15 @@
    "category": "promo",
    "topic_id": "promo",
    "text_head": "参拝記録、どうしてますか？スマホで御朱印の写真を撮ったはいいけど、あとで見返すと",
+   "self_replied": false,
+   "measured": false
+  },
+  {
+   "tweet_id": "2129064119974445442",
+   "posted_at": "2026-12-05T13:03:38.747593+09:00",
+   "category": "mame",
+   "topic_id": "m033",
+   "text_head": "夜間参拝、実は可能な神社が多いんです。ただし社務所が閉まってるので御朱印はもらえ",
    "self_replied": false,
    "measured": false
   }
