@@ -606,7 +606,7 @@
    "topic_id": "promo",
    "text_head": "参拝記録、どうしてますか？スマホで御朱印の写真を撮ったはいいけど、あとで見返すと",
    "self_replied": false,
-   "measured": false
+   "measured": true
   },
   {
    "tweet_id": "2129064119974445442",
@@ -615,7 +615,7 @@
    "topic_id": "m033",
    "text_head": "夜間参拝、実は可能な神社が多いんです。ただし社務所が閉まってるので御朱印はもらえ",
    "self_replied": false,
-   "measured": false
+   "measured": true
   },
   {
    "tweet_id": "2129420771328245780",
