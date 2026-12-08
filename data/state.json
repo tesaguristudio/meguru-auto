@@ -1,5 +1,5 @@
 {
- "post_count": 152,
+ "post_count": 153,
  "used_ids": [
   "m039",
   "s024",
@@ -82,19 +82,11 @@
   "s009",
   "m017",
   "m033",
-  "k004"
+  "k004",
+  "q012"
  ],
  "mame_vol": 51,
  "last_posts": [
-  {
-   "tweet_id": "2107897377524998464",
-   "posted_at": "2026-10-08T03:14:33.920793+09:00",
-   "category": "season",
-   "topic_id": "k014",
-   "text_head": "ゴールデンウィークは遠方の一之宮巡りのチャンス。普段行けない地域の格式高い神社で",
-   "self_replied": false,
-   "measured": true
-  },
   {
    "tweet_id": "2108259972425351271",
    "posted_at": "2026-10-09T03:15:24.118216+09:00",
@@ -625,6 +617,15 @@
    "text_head": "お盆の帰省、実家の氏神様に参拝するのを忘れずに。子どもの頃よく歩いた参道、大人に",
    "self_replied": false,
    "measured": true
+  },
+  {
+   "tweet_id": "2130105638739165425",
+   "posted_at": "2026-12-08T10:02:15.684114+09:00",
+   "category": "question",
+   "topic_id": "q012",
+   "text_head": "複数社巡るとき、私は参拝内容を優先することにしました。効率的に周るのも魅力ですが",
+   "self_replied": false,
+   "measured": false
   }
  ]
 }
