@@ -1,5 +1,5 @@
 {
- "post_count": 153,
+ "post_count": 154,
  "used_ids": [
   "m039",
   "s024",
@@ -83,19 +83,11 @@
   "m017",
   "m033",
   "k004",
-  "q012"
+  "q012",
+  "s010"
  ],
  "mame_vol": 51,
  "last_posts": [
-  {
-   "tweet_id": "2108259972425351271",
-   "posted_at": "2026-10-09T03:15:24.118216+09:00",
-   "category": "mame",
-   "topic_id": "m025",
-   "text_head": "御朱印の受付時間、ご存知ですか？⛩\n\n多くの神社仏閣は9〜16時台のようです。意",
-   "self_replied": false,
-   "measured": true
-  },
   {
    "tweet_id": "2108615600956391481",
    "posted_at": "2026-10-10T02:48:32.674250+09:00",
@@ -624,6 +616,15 @@
    "category": "question",
    "topic_id": "q012",
    "text_head": "複数社巡るとき、私は参拝内容を優先することにしました。効率的に周るのも魅力ですが",
+   "self_replied": false,
+   "measured": false
+  },
+  {
+   "tweet_id": "2130435668073435559",
+   "posted_at": "2026-12-09T07:53:40.880833+09:00",
+   "category": "spot",
+   "topic_id": "s010",
+   "text_head": "鶴岡八幡宮、やっぱり鎌倉の顔ですね。段葛の桜並木が春に輝く光景は、何度見ても心が",
    "self_replied": false,
    "measured": false
   }
