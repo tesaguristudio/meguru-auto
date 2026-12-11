@@ -1,5 +1,5 @@
 {
- "post_count": 155,
+ "post_count": 156,
  "used_ids": [
   "m039",
   "s024",
@@ -85,19 +85,11 @@
   "k004",
   "q012",
   "s010",
-  "d010"
+  "d010",
+  "s011"
  ],
  "mame_vol": 51,
  "last_posts": [
-  {
-   "tweet_id": "2108615600956391481",
-   "posted_at": "2026-10-10T02:48:32.674250+09:00",
-   "category": "mame",
-   "topic_id": "m019",
-   "text_head": "御朱印帳、どう保管していますか？湿気が天敵なので、風通しのいい場所に立てて保管す",
-   "self_replied": true,
-   "measured": true
-  },
   {
    "tweet_id": "2108740053639868710",
    "posted_at": "2026-10-10T11:03:03.610928+09:00",
@@ -628,6 +620,15 @@
    "text_head": "鶴岡八幡宮、やっぱり鎌倉の顔ですね。段葛の桜並木が春に輝く光景は、何度見ても心が",
    "self_replied": false,
    "measured": true
+  },
+  {
+   "tweet_id": "2131253709686423707",
+   "posted_at": "2026-12-11T14:04:17.154241+09:00",
+   "category": "spot",
+   "topic_id": "s011",
+   "text_head": "熱田神宮、師走の参拝。三種の神器・草薙剣を祀る格別な場所。名古屋の杜の中、凛とし",
+   "self_replied": false,
+   "measured": false
   }
  ]
 }
