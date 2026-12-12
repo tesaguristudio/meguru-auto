@@ -1,5 +1,5 @@
 {
- "post_count": 156,
+ "post_count": 157,
  "used_ids": [
   "m039",
   "s024",
@@ -86,19 +86,11 @@
   "q012",
   "s010",
   "d010",
-  "s011"
+  "s011",
+  "m036"
  ],
- "mame_vol": 51,
+ "mame_vol": 52,
  "last_posts": [
-  {
-   "tweet_id": "2108740053639868710",
-   "posted_at": "2026-10-10T11:03:03.610928+09:00",
-   "category": "spot",
-   "topic_id": "s025",
-   "text_head": "宗像大社は道の神様を祀る社。沖ノ島を含む世界遺産で、古代から海上交易の守り神とし",
-   "self_replied": false,
-   "measured": true
-  },
   {
    "tweet_id": "2109094820375671186",
    "posted_at": "2026-10-11T10:32:47.245531+09:00",
@@ -627,6 +619,15 @@
    "category": "spot",
    "topic_id": "s011",
    "text_head": "熱田神宮、師走の参拝。三種の神器・草薙剣を祀る格別な場所。名古屋の杜の中、凛とし",
+   "self_replied": false,
+   "measured": false
+  },
+  {
+   "tweet_id": "2131613607817277860",
+   "posted_at": "2026-12-12T13:54:24.659598+09:00",
+   "category": "mame",
+   "topic_id": "m036",
+   "text_head": "刺繍御朱印、初めて見たときの感動忘れられません。布地に細かく施された糸の質感、光",
    "self_replied": false,
    "measured": false
   }
