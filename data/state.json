@@ -1,5 +1,5 @@
 {
- "post_count": 158,
+ "post_count": 159,
  "used_ids": [
   "m039",
   "s024",
@@ -88,19 +88,11 @@
   "d010",
   "s011",
   "m036",
-  "k012"
+  "k012",
+  "m003"
  ],
- "mame_vol": 52,
+ "mame_vol": 53,
  "last_posts": [
-  {
-   "tweet_id": "2109746095697846590",
-   "posted_at": "2026-10-13T05:40:43.582815+09:00",
-   "category": "mame",
-   "topic_id": "m002",
-   "text_head": "御朱印帳を神社とお寺で分けるべき？これ、よく悩まれるポイントですよね。実は厳密な",
-   "self_replied": true,
-   "measured": true
-  },
   {
    "tweet_id": "2110079042229854288",
    "posted_at": "2026-10-14T03:43:43.072764+09:00",
@@ -629,6 +621,15 @@
    "category": "season",
    "topic_id": "k012",
    "text_head": "梅の季節が近づいてきました。天満宮と梅、この組み合わせが好きです。菅原道真公が梅",
+   "self_replied": false,
+   "measured": false
+  },
+  {
+   "tweet_id": "2132051361424638026",
+   "posted_at": "2026-12-13T18:53:53.069238+09:00",
+   "category": "mame",
+   "topic_id": "m003",
+   "text_head": "見開き御朱印、ご存知ですか？⛩\n\n2ページを使った迫力ある御朱印のことなんです。",
    "self_replied": false,
    "measured": false
   }
