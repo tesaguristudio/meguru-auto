@@ -1,5 +1,5 @@
 {
- "post_count": 159,
+ "post_count": 160,
  "used_ids": [
   "m039",
   "s024",
@@ -93,15 +93,6 @@
  ],
  "mame_vol": 53,
  "last_posts": [
-  {
-   "tweet_id": "2110079042229854288",
-   "posted_at": "2026-10-14T03:43:43.072764+09:00",
-   "category": "season",
-   "topic_id": "cal-10-17",
-   "text_head": "神嘗祭（かんなめさい）ってご存知ですか？⛩\n\n伊勢神宮で毎年秋に執り行われる、天",
-   "self_replied": false,
-   "measured": true
-  },
   {
    "tweet_id": "2110404399298413001",
    "posted_at": "2026-10-15T01:16:34.238916+09:00",
@@ -632,6 +623,15 @@
    "text_head": "見開き御朱印、ご存知ですか？⛩\n\n2ページを使った迫力ある御朱印のことなんです。",
    "self_replied": false,
    "measured": true
+  },
+  {
+   "tweet_id": "2132766513283133460",
+   "posted_at": "2026-12-15T18:15:37.912402+09:00",
+   "category": "promo",
+   "topic_id": "promo",
+   "text_head": "参拝した神社仏閣をサッと記録できたら、いいと思いませんか？御朱印の写真もまとめて",
+   "self_replied": false,
+   "measured": false
   }
  ]
 }
