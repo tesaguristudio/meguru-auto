@@ -1,5 +1,5 @@
 {
- "post_count": 161,
+ "post_count": 162,
  "used_ids": [
   "m039",
   "s024",
@@ -90,19 +90,11 @@
   "m036",
   "k012",
   "m003",
-  "k005"
+  "k005",
+  "m040"
  ],
- "mame_vol": 53,
+ "mame_vol": 54,
  "last_posts": [
-  {
-   "tweet_id": "2110763617209725394",
-   "posted_at": "2026-10-16T01:03:58.734215+09:00",
-   "category": "season",
-   "topic_id": "cal-10-17",
-   "text_head": "神嘗祭（かんなめさい）ってご存知ですか？伊勢神宮で秋に行われる最重要祭事のひとつ",
-   "self_replied": true,
-   "measured": true
-  },
   {
    "tweet_id": "2111123020743942545",
    "posted_at": "2026-10-17T00:52:07.151475+09:00",
@@ -631,6 +623,15 @@
    "category": "season",
    "topic_id": "k005",
    "text_head": "夏の早朝参拝、本当に気持ちいい。蝉の声と静寂が混在する中、ひんやりした空気の中で",
+   "self_replied": false,
+   "measured": false
+  },
+  {
+   "tweet_id": "2133300999343186157",
+   "posted_at": "2026-12-17T05:39:30.209143+09:00",
+   "category": "mame",
+   "topic_id": "m040",
+   "text_head": "お寺の御朱印を眺めていて気づくこと。梵字が一文字入ってることが多いんです。これっ",
    "self_replied": false,
    "measured": false
   }
