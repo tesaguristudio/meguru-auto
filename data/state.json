@@ -1,5 +1,5 @@
 {
- "post_count": 160,
+ "post_count": 161,
  "used_ids": [
   "m039",
   "s024",
@@ -89,19 +89,11 @@
   "s011",
   "m036",
   "k012",
-  "m003"
+  "m003",
+  "k005"
  ],
  "mame_vol": 53,
  "last_posts": [
-  {
-   "tweet_id": "2110404399298413001",
-   "posted_at": "2026-10-15T01:16:34.238916+09:00",
-   "category": "promo",
-   "topic_id": "promo",
-   "text_head": "参拝記録、どうしてますか？📱\n\n御朱印帳は重いし、写真も散らばる…そんなとき個人",
-   "self_replied": false,
-   "measured": true
-  },
   {
    "tweet_id": "2110763617209725394",
    "posted_at": "2026-10-16T01:03:58.734215+09:00",
@@ -630,6 +622,15 @@
    "category": "promo",
    "topic_id": "promo",
    "text_head": "参拝した神社仏閣をサッと記録できたら、いいと思いませんか？御朱印の写真もまとめて",
+   "self_replied": false,
+   "measured": false
+  },
+  {
+   "tweet_id": "2133071486122381817",
+   "posted_at": "2026-12-16T14:27:28.928130+09:00",
+   "category": "season",
+   "topic_id": "k005",
+   "text_head": "夏の早朝参拝、本当に気持ちいい。蝉の声と静寂が混在する中、ひんやりした空気の中で",
    "self_replied": false,
    "measured": false
   }
